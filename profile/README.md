@@ -11,7 +11,7 @@ The project is in early development. We are working toward our first release.
 ### 🌐 Current Infrastructure idea:
 | Status | Component | Status | Version |
 |:------:|-----------|--------|---------|
-| 🔴 | Web Interface |  | `No release` |
+| 🔴 | Web Interface | Development | `No release` |
 | 🔴 | Server | Waiting | `No release` |
 | 🔴 | Microcontroller Devices | Waiting | `No release` |
 
