@@ -1,36 +1,40 @@
 ## 👋 Welcome to IoT-Railstation
-IoT-Railstation is an open-source project designed to modernize model railways using modern IoT technology.\
-We use microcontrollers, MQTT and dedicated software to connect and control railway components such as trains, tracks, switches and signals. The project is currently in early development, and we are working towards our first release.\
-\
+IoT-Railstation is an open-source project that modernizes model railways using IoT technology. It connects trains, tracks, switches and signals through microcontrollers, MQTT and a central server.
+The project is in early development. We are working toward our first release.
+
 ![CurrentVersion](https://img.shields.io/badge/Current_Version-Currently_in_Development-darkred)
 ![License](https://img.shields.io/badge/license-MIT-orange)
 
 > [!CAUTION]
-> This Project is still in development. Only after the First Release an completly Install Guide and Tutorials will be final.
-
-### 💻 Current Status
-| Status | Projekt | Version |
-|:------:|---------|:-------:|
-| 🔴 | Desktop App | `No release` |
-| 🔴 | Server | `No release` |
-| 🔴 | Slaves | `No release` |
+> This project is still in development. Complete installation guides and tutorials will be available with the first release.
 
 ### 🌐 Current Infrastructure idea:
--> **IoT-Railstation Server** => A dedicated server service that manages the railway system and provides the central control logic. This allows the railway to operate independently without requiring a desktop application to be running at all times.\
--> **IoT-Railstation Desktop** => A Windows desktop application that connects to the IoT-Railstation Server. It allows users to monitor, control and configure their railway system, as well as create and edit tracks.\
--> **IoT-Railstation Slaves** => Microcontrollers that receive and execute commands from the IoT-Railstation Server. They handle the direct control of railway hardware such as motors, lights, switches and signals.
+| Status | Component | Status | Version |
+|:------:|-----------|--------|---------|
+| 🔴 | Web Interface |  | `No release` |
+| 🔴 | Server | Waiting | `No release` |
+| 🔴 | Microcontroller Devices | Waiting | `No release` |
+
+### Infrastructure
+- **IoT-Railstation Web Interface** - A browser based interface for monitoring trains, controlling switches and signals, and creating and editing track layouts. Users can connect from a computer, tablet or smartphone.
+- **IoT-Railstation Server** - Runs on a Raspberry Pi or another always on device. It manages railway logic, coordinates devices and hosts the web interface. The railway can continue operating when the user's laptop is off.
+- **IoT-Railstation Microcontrollers** - Devices such as the ESP32 that communicate with the server over MQTT. They control motors, lights, switches and signals and report sensor data. They should bring connected equipment to a safe state if the server connection is lost.
 
 ### 🗺️ Our Roadmap
-- [ ] Think about the Architecture and more stuff
-- [ ] Write the Core Architecture
-- [ ] Add Slave Devices connect to Server
-- [ ] Add Live Train Feature
-- [ ] Add Track Editor to create custom Tracks
-- [ ] Add Track Play Mode to use and see details for the Track
-- [ ] Release IoT-Railstation v.1.0.0
+- [ ] Define the system architecture and MQTT message format
+- [ ] Build the core server and web interface
+- [ ] Connect the first microcontroller and exchange status updates and commands
+- [ ] Add local fail-safe behavior on connection loss
+- [ ] Display live train positions and status
+- [ ] Build a track layout editor
+- [ ] Add a live operating mode with track controls and details
+- [ ] Aaaaaand many more things
+- [ ] Publish installation guides and release IoT-Railstation v1.0.0
 
 ### 💻 Tech Stack:
-- MQTT
-- C++
-- Electron
-- JavaScript
+- **JavaScript** - Server and web interface
+- **Node.js** - Server runtime
+- **HTML and CSS** - Browser interface
+- **MQTT** - Communication between the server and microcontrollers
+- **C++** - Microcontroller firmware
+- **Raspberry Pi OS** - Operating system for the central server
