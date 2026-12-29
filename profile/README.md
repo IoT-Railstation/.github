@@ -5,6 +5,9 @@ The project is in early development. We are working toward our first release.
 ![CurrentVersion](https://img.shields.io/badge/Current_Version-Currently_in_Development-darkred)
 ![License](https://img.shields.io/badge/license-MIT-orange)
 
+> [!TIP]
+> Read through our wiki page at https://wiki.iot-railstation.de
+
 > [!CAUTION]
 > This project is still in development. Complete installation guides and tutorials will be available with the first release.
 
