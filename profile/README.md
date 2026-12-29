@@ -7,6 +7,8 @@ The project is in early development. We are working toward our first release.
 
 > [!CAUTION]
 > This project is still in development. Complete installation guides and tutorials will be available with the first release.
+> [!CAUTION]
+> This project may does not meet todays Security Standards!!! Please MAKE SURE to not Host it Publicly (why ever you wanted to do that) and ONLY use it in your Secure Network!!! We do not take any Responsibility for Security Issues!!!
 
 ### 🌐 Current Infrastructure idea:
 | Status | Component | Status | Version |
